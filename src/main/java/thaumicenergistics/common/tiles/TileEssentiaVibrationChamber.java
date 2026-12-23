@@ -34,7 +34,7 @@ import thaumicenergistics.common.tiles.abstraction.TileEVCBase;
  */
 public class TileEssentiaVibrationChamber extends TileEVCBase implements IGridTickable, IWailaSource {
 
-    private static String NBTKEY_TIME_REMAINING = "TRemain", NBTKEY_PROCESSING_SPEED = "ProcSpeed",
+    private static final String NBTKEY_TIME_REMAINING = "TRemain", NBTKEY_PROCESSING_SPEED = "ProcSpeed",
             NBTKEY_POWER_PER_TICK = "PwrPerTick", NBTKEY_PROCESSING_ASPECT = "ProcAspect";
 
     /**
