@@ -102,7 +102,7 @@ public abstract class TileEVCBase extends AENetworkTile implements IEssentiaTran
 
     @Override
     public int addToContainer(final Aspect aspect, final int amount) {
-        return this.addEssentia(aspect, amount, Actionable.MODULATE);
+        return amount - this.addEssentia(aspect, amount, Actionable.MODULATE);
     }
 
     @Override
